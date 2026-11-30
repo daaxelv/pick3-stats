@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-11-30T01:28:13.225838Z",
+  "checked_at": "2026-11-30T10:40:54.734563Z",
   "conflict_count": 0,
-  "csv_sha256": "ca0f6083304a7e5459392a7ebb7330345803b660b203825b49a20628f08b8309",
+  "csv_sha256": "81cc767f2d04a3e141f67de7e629efee4db3baf65674a212d020e1dd485a0e75",
   "expected_through": {
-    "EVE": "2026-11-28",
+    "EVE": "2026-11-29",
     "MID": "2026-11-29"
   },
   "failed_sources": [
     "P3_EVE"
   ],
   "newest_dates": {
-    "M4L": "2026-11-28",
+    "M4L": "2026-11-29",
     "P3_EVE": "2026-11-05",
     "P3_MID": "2026-11-29",
-    "P4_EVE": "2026-11-28",
+    "P4_EVE": "2026-11-29",
     "P4_MID": "2026-11-29"
   },
   "ok": false,
@@ -42,20 +42,21 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "MID": []
   },
-  "rows_added": 0,
-  "rows_after": 27670,
+  "rows_added": 2,
+  "rows_after": 27672,
   "rows_before": 27670,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-28",
+      "newest_date": "2026-11-29",
       "ok": true,
       "records_seen": 10,
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
@@ -78,10 +79,10 @@
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
     },
     "P4_EVE": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-28",
+      "newest_date": "2026-11-29",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
