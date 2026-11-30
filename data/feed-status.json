@@ -1,59 +1,32 @@
 {
-  "checked_at": "2026-11-30T10:40:54.734563Z",
+  "checked_at": "2026-11-30T14:37:48.059872Z",
   "conflict_count": 0,
-  "csv_sha256": "81cc767f2d04a3e141f67de7e629efee4db3baf65674a212d020e1dd485a0e75",
+  "csv_sha256": "c55c6bfed09edacb763915c8b1948fb0b82aadc40c55e91f2930a17976df8550",
   "expected_through": {
     "EVE": "2026-11-29",
     "MID": "2026-11-29"
   },
-  "failed_sources": [
-    "P3_EVE"
-  ],
+  "failed_sources": [],
   "newest_dates": {
     "M4L": "2026-11-29",
-    "P3_EVE": "2026-11-05",
+    "P3_EVE": "2026-11-29",
     "P3_MID": "2026-11-29",
     "P4_EVE": "2026-11-29",
     "P4_MID": "2026-11-29"
   },
-  "ok": false,
-  "partial_failure": true,
+  "ok": true,
+  "partial_failure": false,
   "recent_missing": {
-    "EVE": [
-      "2026-11-06",
-      "2026-11-07",
-      "2026-11-08",
-      "2026-11-09",
-      "2026-11-10",
-      "2026-11-11",
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-14",
-      "2026-11-15",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19",
-      "2026-11-20",
-      "2026-11-21",
-      "2026-11-22",
-      "2026-11-23",
-      "2026-11-24",
-      "2026-11-25",
-      "2026-11-26",
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29"
-    ],
+    "EVE": [],
     "MID": []
   },
-  "rows_added": 2,
-  "rows_after": 27672,
-  "rows_before": 27670,
+  "rows_added": 24,
+  "rows_after": 27696,
+  "rows_before": 27672,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-11-29",
@@ -62,11 +35,12 @@
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
     },
     "P3_EVE": {
-      "added": 0,
+      "added": 24,
+      "attempts": 1,
       "conflicts": [],
-      "error": "malformed Pick 3 digits on 2026-11-26",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-11-29",
+      "ok": true,
+      "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
@@ -79,7 +53,7 @@
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
     },
     "P4_EVE": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-11-29",
