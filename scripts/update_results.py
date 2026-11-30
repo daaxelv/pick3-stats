@@ -106,7 +106,7 @@ class ResultTableParser(HTMLParser):
             if tag == "tr" and "c-draw-card" in classes:
                 if self.row is not None:
                     raise ValueError("nested result row")
-                self.row = {"dates": [], "balls": [], "bonus": []}
+                self.row = {"dates": [], "balls": [], "bonus": [], "labels": []}
             if self.row is not None:
                 field = None
                 if "c-draw-card__draw-date-sub" in classes:
@@ -132,6 +132,8 @@ class ResultTableParser(HTMLParser):
             if capture:
                 field, index = capture
                 self.row[field][index] += data
+            elif data.strip() in {"Main", "Double"}:
+                self.row["labels"].append((data.strip(), len(self.row["balls"]), len(self.row["bonus"])))
 
     def handle_endtag(self, tag):
         matching = next((i for i in range(len(self.stack) - 1, -1, -1) if self.stack[i][0] == tag), None)
@@ -167,7 +169,10 @@ def parse_result_rows(html: str, n_digits: int | None = None) -> Iterable[tuple[
         if len(bonus) != 1 or not re.fullmatch(r"[0-9]", bonus[0]):
             raise ValueError(f"missing or malformed bonus on {draw_date}")
         if n_digits is not None:
-            if len(balls) != n_digits or any(not re.fullmatch(r"[0-9]", ball) for ball in balls):
+            expected_count = n_digits
+            if row["labels"] == [("Main", 0, 0), ("Double", n_digits, 1)]:
+                expected_count *= 2
+            if len(balls) != expected_count or any(not re.fullmatch(r"[0-9]", ball) for ball in balls):
                 raise ValueError(f"malformed Pick {n_digits} digits on {draw_date}")
         else:
             if len(balls) != 5 or any(not re.fullmatch(r"[0-9]{1,2}", ball) for ball in balls):
@@ -176,7 +181,7 @@ def parse_result_rows(html: str, n_digits: int | None = None) -> Iterable[tuple[
             if len(set(numbers)) != 5 or not all(1 <= n <= 58 for n in numbers) or not 1 <= int(bonus[0]) <= 5:
                 raise ValueError(f"malformed M4L draw on {draw_date}")
             balls = list(map(str, numbers))
-        yield draw_date, "-".join(balls), bonus[0]
+        yield draw_date, "-".join(balls[:n_digits]), bonus[0]
 
 
 def parse_page(html: str, n_digits: int) -> Iterable[tuple[str, str, str]]:
