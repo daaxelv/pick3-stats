@@ -152,6 +152,17 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(list(updater.parse_page(copied + script + hidden + draw_html(21, '007', '5'), 3)),
                          [('2026-09-21', '0-0-7', '5')])
 
+    def test_double_draw_preserves_main_digits_and_fireball(self):
+        main = draw_html(21, '026', '2').replace('<li', '<span>Main</span><li', 1)
+        double = '<span>Double</span>' + ''.join(
+            f'<li class="c-ball">{digit}</li>' for digit in '204'
+        )
+        html = main.replace('<td>Top prize', double + '<td>Top prize')
+        self.assertEqual(list(updater.parse_page(html, 3)), [('2026-09-21', '0-2-6', '2')])
+        for malformed in (html.replace('Double', 'Other'), html.replace('>4</li>', '>x</li>')):
+            with self.assertRaisesRegex(ValueError, 'malformed Pick 3 digits'):
+                list(updater.parse_page(malformed, 3))
+
     def test_dated_malformed_rows_fail_instead_of_silently_skipping(self):
         for html in [draw_html(21, '12', '5'), draw_html(21, '1234', '5'),
                      draw_html(21, '123', ''), draw_html(21, '123', '10'),
