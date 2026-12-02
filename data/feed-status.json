@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-01T12:22:07.628137Z",
+  "checked_at": "2026-12-02T11:00:46.258780Z",
   "conflict_count": 0,
-  "csv_sha256": "346844758b22c6f31e59a6e2d4653f222b3d2a1fb693db2764371bacf21cfada",
+  "csv_sha256": "f5ee6e72ea2ca8f0ae9c21ef88d2af1e674c0e5a27526b96434d56a883795f75",
   "expected_through": {
-    "EVE": "2026-11-30",
-    "MID": "2026-11-30"
+    "EVE": "2026-12-01",
+    "MID": "2026-12-01"
   },
   "failed_sources": [],
   "newest_dates": {
-    "M4L": "2026-11-30",
-    "P3_EVE": "2026-11-30",
-    "P3_MID": "2026-11-30",
-    "P4_EVE": "2026-11-30",
-    "P4_MID": "2026-11-30"
+    "M4L": "2026-12-01",
+    "P3_EVE": "2026-12-01",
+    "P3_MID": "2026-12-01",
+    "P4_EVE": "2026-12-01",
+    "P4_MID": "2026-12-01"
   },
   "ok": true,
   "partial_failure": false,
@@ -20,16 +20,16 @@
     "EVE": [],
     "MID": []
   },
-  "rows_added": 3,
-  "rows_after": 27701,
-  "rows_before": 27698,
+  "rows_added": 5,
+  "rows_after": 27706,
+  "rows_before": 27701,
   "schema_version": 1,
   "sources": {
     "M4L": {
       "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-01",
       "ok": true,
       "records_seen": 10,
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
@@ -38,16 +38,16 @@
       "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-01",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-01",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
@@ -56,16 +56,16 @@
       "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-01",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
     },
     "P4_MID": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-01",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-4/year"
