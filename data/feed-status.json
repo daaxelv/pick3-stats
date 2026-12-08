@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-08T03:13:37.123466Z",
+  "checked_at": "2026-12-08T14:40:50.085330Z",
   "conflict_count": 0,
-  "csv_sha256": "ab7bc5367c4756cff8c366045cbc671cabaa7f8d90992f4e803e91df85afe8a7",
+  "csv_sha256": "d2a85ddcf44cd1beb232662851b54571703c3456bc651548d6e2874255d1808c",
   "expected_through": {
-    "EVE": "2026-12-06",
+    "EVE": "2026-12-07",
     "MID": "2026-12-07"
   },
   "failed_sources": [],
   "newest_dates": {
-    "M4L": "2026-12-06",
-    "P3_EVE": "2026-12-06",
+    "M4L": "2026-12-07",
+    "P3_EVE": "2026-12-07",
     "P3_MID": "2026-12-07",
-    "P4_EVE": "2026-12-06",
+    "P4_EVE": "2026-12-07",
     "P4_MID": "2026-12-07"
   },
   "ok": true,
@@ -20,31 +20,31 @@
     "EVE": [],
     "MID": []
   },
-  "rows_added": 2,
-  "rows_after": 27733,
-  "rows_before": 27731,
+  "rows_added": 3,
+  "rows_after": 27736,
+  "rows_before": 27733,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-06",
+      "newest_date": "2026-12-07",
       "ok": true,
       "records_seen": 10,
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
     },
     "P3_EVE": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-06",
+      "newest_date": "2026-12-07",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-07",
@@ -53,16 +53,16 @@
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
     },
     "P4_EVE": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-06",
+      "newest_date": "2026-12-07",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
     },
     "P4_MID": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-07",
