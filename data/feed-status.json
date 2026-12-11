@@ -1,76 +1,73 @@
 {
-  "checked_at": "2026-12-10T19:53:26.077707Z",
+  "checked_at": "2026-12-11T09:55:01.576261Z",
   "conflict_count": 0,
-  "csv_sha256": "25be1888c4236c6c0011804a8d6ddcb12de2ba708f81e1ba8b20ba62d5d95a42",
+  "csv_sha256": "2bfb55d3e5e203bf859dda3192ca35c72f84c77906a0ac5eb91dcc03948d20b5",
   "expected_through": {
-    "EVE": "2026-12-09",
+    "EVE": "2026-12-10",
     "MID": "2026-12-10"
   },
-  "failed_sources": [
-    "P3_MID",
-    "P3_EVE",
-    "P4_MID",
-    "P4_EVE",
-    "M4L"
-  ],
+  "failed_sources": [],
   "newest_dates": {
-    "M4L": "2026-12-08",
-    "P3_EVE": "2026-12-09",
-    "P3_MID": "2026-12-09",
-    "P4_EVE": "2026-12-09",
-    "P4_MID": "2026-12-09"
+    "M4L": "2026-12-10",
+    "P3_EVE": "2026-12-10",
+    "P3_MID": "2026-12-10",
+    "P4_EVE": "2026-12-10",
+    "P4_MID": "2026-12-10"
   },
-  "ok": false,
-  "partial_failure": true,
+  "ok": true,
+  "partial_failure": false,
   "recent_missing": {
     "EVE": [],
-    "MID": [
-      "2026-12-10"
-    ]
+    "MID": []
   },
-  "rows_added": 0,
-  "rows_after": 27745,
+  "rows_added": 6,
+  "rows_after": 27751,
   "rows_before": 27745,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 0,
+      "added": 2,
+      "attempts": 1,
       "conflicts": [],
-      "error": "fetch failed after 1 attempt(s): HTTP Error 403: Forbidden",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-12-10",
+      "ok": true,
+      "records_seen": 10,
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
     },
     "P3_EVE": {
-      "added": 0,
+      "added": 1,
+      "attempts": 1,
       "conflicts": [],
-      "error": "fetch failed after 1 attempt(s): HTTP Error 403: Forbidden",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-12-10",
+      "ok": true,
+      "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
-      "added": 0,
+      "added": 1,
+      "attempts": 1,
       "conflicts": [],
-      "error": "fetch failed after 1 attempt(s): HTTP Error 403: Forbidden",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-12-10",
+      "ok": true,
+      "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
     },
     "P4_EVE": {
-      "added": 0,
+      "added": 1,
+      "attempts": 1,
       "conflicts": [],
-      "error": "fetch failed after 1 attempt(s): HTTP Error 403: Forbidden",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-12-10",
+      "ok": true,
+      "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
     },
     "P4_MID": {
-      "added": 0,
+      "added": 1,
+      "attempts": 1,
       "conflicts": [],
-      "error": "fetch failed after 1 attempt(s): HTTP Error 403: Forbidden",
-      "ok": false,
-      "records_seen": 0,
+      "newest_date": "2026-12-10",
+      "ok": true,
+      "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-4/year"
     }
   }
