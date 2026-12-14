@@ -74,12 +74,16 @@ def request_text(
                 return response.read().decode("utf-8", errors="replace"), attempt
         except urllib.error.HTTPError as exc:
             last_error = exc
-            if exc.code not in {408, 425, 429, 500, 502, 503, 504}:
+            if exc.code not in {403, 408, 425, 429, 500, 502, 503, 504}:
                 break
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             last_error = exc
         if attempt < attempts:
-            sleep(2 ** (attempt - 1))
+            # LotteryUSA sometimes returns 403 for only part of a scheduled run.
+            delay = 2 ** (attempt - 1)
+            if isinstance(last_error, urllib.error.HTTPError) and last_error.code == 403:
+                delay *= 10
+            sleep(delay)
     raise RuntimeError(f"fetch failed after {attempt} attempt(s): {last_error}") from last_error
 
 
