@@ -116,6 +116,24 @@ class CollectorTests(unittest.TestCase):
         self.assertIn("future draw date", status["sources"]["P3_MID"]["error"])
         self.assertNotIn(("P3", "2026-09-23", "MID"), {updater.record_key(row) for row in updater.read_csv()})
 
+    def test_intermittent_403_recovers_after_backoff(self):
+        url = "https://example.test"
+        denied = urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+        delays = []
+        with mock.patch.object(updater.urllib.request, "urlopen", side_effect=[denied, denied, FakeResponse("ok")]):
+            self.assertEqual(updater.request_text(url, sleep=delays.append), ("ok", 3))
+        self.assertEqual(delays, [10, 20])
+
+    def test_persistent_403_still_reports_failure(self):
+        url = "https://example.test"
+        denied = urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
+        delays = []
+        with mock.patch.object(updater.urllib.request, "urlopen", side_effect=denied) as opened:
+            with self.assertRaisesRegex(RuntimeError, "after 3 attempt.*403"):
+                updater.request_text(url, sleep=delays.append)
+        self.assertEqual(opened.call_count, 3)
+        self.assertEqual(delays, [10, 20])
+
     def test_retries_transient_network_error(self):
         side_effects = [urllib.error.URLError("temporary"), FakeResponse("ok")]
         with mock.patch.object(updater.urllib.request, "urlopen", side_effect=side_effects) as opened:
