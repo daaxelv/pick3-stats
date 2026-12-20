@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T22:39:41.301201Z",
+  "checked_at": "2026-12-20T01:29:35.421453Z",
   "conflict_count": 0,
   "csv_sha256": "d74029b892712f9f30e4acdcb88beb28f333e0352f03559f6f0d966b433980f3",
   "expected_through": {
@@ -63,7 +63,7 @@
     },
     "P4_MID": {
       "added": 0,
-      "attempts": 2,
+      "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-19",
       "ok": true,
