@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-25T16:53:45.508224Z",
+  "checked_at": "2026-12-25T21:59:54.493124Z",
   "conflict_count": 0,
   "csv_sha256": "ba19b76721b911328f3388c8dd11779717d6c5a8804c5c24e5429eba9a0930fd",
   "expected_through": {
     "EVE": "2026-12-24",
-    "MID": "2026-12-24"
+    "MID": "2026-12-25"
   },
   "failed_sources": [],
   "newest_dates": {
@@ -18,7 +18,9 @@
   "partial_failure": false,
   "recent_missing": {
     "EVE": [],
-    "MID": []
+    "MID": [
+      "2026-12-25"
+    ]
   },
   "rows_added": 0,
   "rows_after": 27821,
