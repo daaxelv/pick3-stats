@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-26T02:26:13.315912Z",
+  "checked_at": "2026-12-26T09:09:09.147427Z",
   "conflict_count": 0,
-  "csv_sha256": "ba19b76721b911328f3388c8dd11779717d6c5a8804c5c24e5429eba9a0930fd",
+  "csv_sha256": "fcad4e7e38b8bfea51126f03c88436d9e882838288d22c60968f33a28bd7f1f4",
   "expected_through": {
-    "EVE": "2026-12-24",
+    "EVE": "2026-12-25",
     "MID": "2026-12-25"
   },
   "failed_sources": [],
   "newest_dates": {
-    "M4L": "2026-12-24",
+    "M4L": "2026-12-25",
     "P3_EVE": "2026-12-24",
     "P3_MID": "2026-12-24",
     "P4_EVE": "2026-12-24",
@@ -17,21 +17,23 @@
   "ok": true,
   "partial_failure": false,
   "recent_missing": {
-    "EVE": [],
+    "EVE": [
+      "2026-12-25"
+    ],
     "MID": [
       "2026-12-25"
     ]
   },
-  "rows_added": 0,
-  "rows_after": 27821,
+  "rows_added": 1,
+  "rows_after": 27822,
   "rows_before": 27821,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-25",
       "ok": true,
       "records_seen": 10,
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
