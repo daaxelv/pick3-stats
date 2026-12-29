@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T19:16:23.458528Z",
+  "checked_at": "2026-12-29T02:31:48.128064Z",
   "conflict_count": 0,
   "csv_sha256": "194dfa34d1b956b1cddbcb1d61163f3900055c8392035532ad30df76a11f4cd4",
   "expected_through": {
@@ -24,9 +24,9 @@
       "2026-12-25"
     ]
   },
-  "rows_added": 2,
+  "rows_added": 0,
   "rows_after": 27834,
-  "rows_before": 27832,
+  "rows_before": 27834,
   "schema_version": 1,
   "sources": {
     "M4L": {
@@ -48,7 +48,7 @@
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-28",
@@ -66,7 +66,7 @@
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
     },
     "P4_MID": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-28",
