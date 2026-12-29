@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-29T18:08:57.812556Z",
+  "checked_at": "2026-12-29T23:47:17.207729Z",
   "conflict_count": 0,
-  "csv_sha256": "d5b69ad6a22ca1edd735ab5a592f232e7c76bcd8a61b860e78e8444f7c7a92fa",
+  "csv_sha256": "2331afaa5234c10776273610f06ab3524512abec09ef6da455a56f8f719e5bdf",
   "expected_through": {
     "EVE": "2026-12-28",
-    "MID": "2026-12-28"
+    "MID": "2026-12-29"
   },
   "failed_sources": [],
   "newest_dates": {
     "M4L": "2026-12-28",
     "P3_EVE": "2026-12-28",
-    "P3_MID": "2026-12-28",
+    "P3_MID": "2026-12-29",
     "P4_EVE": "2026-12-28",
-    "P4_MID": "2026-12-28"
+    "P4_MID": "2026-12-29"
   },
   "ok": true,
   "partial_failure": false,
@@ -24,8 +24,8 @@
       "2026-12-25"
     ]
   },
-  "rows_added": 0,
-  "rows_after": 27837,
+  "rows_added": 2,
+  "rows_after": 27839,
   "rows_before": 27837,
   "schema_version": 1,
   "sources": {
@@ -48,10 +48,10 @@
       "url": "https://www.lotteryusa.com/new-jersey/pick-3/year"
     },
     "P3_MID": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-28",
+      "newest_date": "2026-12-29",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
@@ -66,10 +66,10 @@
       "url": "https://www.lotteryusa.com/new-jersey/pick-4/year"
     },
     "P4_MID": {
-      "added": 0,
+      "added": 1,
       "attempts": 1,
       "conflicts": [],
-      "newest_date": "2026-12-28",
+      "newest_date": "2026-12-29",
       "ok": true,
       "records_seen": 50,
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-4/year"
