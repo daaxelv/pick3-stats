@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T06:50:53.112610Z",
+  "checked_at": "2026-12-31T14:57:25.409401Z",
   "conflict_count": 0,
   "csv_sha256": "7ce4aca7d29066c5896b7cecf1d7c200408d42885945db5db899225f289b2a1c",
   "expected_through": {
@@ -24,13 +24,13 @@
       "2026-12-25"
     ]
   },
-  "rows_added": 3,
+  "rows_added": 0,
   "rows_after": 27847,
-  "rows_before": 27844,
+  "rows_before": 27847,
   "schema_version": 1,
   "sources": {
     "M4L": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-30",
@@ -39,7 +39,7 @@
       "url": "https://www.lotteryusa.com/new-jersey/millionaire-for-life/"
     },
     "P3_EVE": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-30",
@@ -57,7 +57,7 @@
       "url": "https://www.lotteryusa.com/new-jersey/midday-pick-3/year"
     },
     "P4_EVE": {
-      "added": 1,
+      "added": 0,
       "attempts": 1,
       "conflicts": [],
       "newest_date": "2026-12-30",
